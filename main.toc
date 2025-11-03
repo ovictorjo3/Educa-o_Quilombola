@@ -1,10 +1,10 @@
 \babel@toc {brazil}{}\relax 
 \beamer@sectionintoc {1}{Contexto}{3}{0}{1}
-\beamer@sectionintoc {2}{Os quilombolas}{7}{0}{2}
-\beamer@sectionintoc {3}{O processo de aquilombamento}{11}{0}{3}
-\beamer@sectionintoc {4}{Direito à educação}{14}{0}{4}
-\beamer@sectionintoc {5}{Características das escolas quilombolas}{16}{0}{5}
-\beamer@sectionintoc {6}{Etapas e modalidades da Educação Escolar Quilombola}{18}{0}{6}
-\beamer@sectionintoc {7}{O currículo}{20}{0}{7}
-\beamer@sectionintoc {8}{O projeto político-pedagógico (PPP)}{22}{0}{8}
-\beamer@sectionintoc {9}{Referências}{30}{0}{9}
+\beamer@sectionintoc {2}{Os quilombolas}{9}{0}{2}
+\beamer@sectionintoc {3}{O processo de aquilombamento}{13}{0}{3}
+\beamer@sectionintoc {4}{Direito à educação}{16}{0}{4}
+\beamer@sectionintoc {5}{Características das escolas quilombolas}{18}{0}{5}
+\beamer@sectionintoc {6}{Etapas e modalidades da Educação Escolar Quilombola}{20}{0}{6}
+\beamer@sectionintoc {7}{O currículo}{22}{0}{7}
+\beamer@sectionintoc {8}{O projeto político-pedagógico (PPP)}{24}{0}{8}
+\beamer@sectionintoc {9}{Referências}{32}{0}{9}
